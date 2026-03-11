@@ -1,0 +1,83 @@
+body{ 
+background: hsla(213, 77%, 14%, 1);
+
+background: linear-gradient(90deg, hsla(213, 77%, 14%, 1) 0%, hsla(202, 27%, 45%, 1) 100%);
+
+background: -moz-linear-gradient(90deg, hsla(213, 77%, 14%, 1) 0%, hsla(202, 27%, 45%, 1) 100%);
+
+
+}
+
+    
+.Login{
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: large;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 10px;
+    width: 300px;
+    height: 300px;
+    
+    
+}
+
+.input{
+     border-radius: 12px;
+     padding: 5px;
+     height: 32px;
+     width: 250px;
+    
+    
+}
+.title{
+    color: white;
+    text-align: center;
+
+}
+
+
+.input{
+    border-radius: 10px;
+    padding: 5px;
+    height: 32px;
+    width: 250px;
+}
+
+.button{
+    border-radius: 12px;
+    font-size: medium;
+    padding: 5px;
+    height: 32px;
+    width: 100px;
+    transition: 0.2s;
+    margin-bottom: 10px ;
+ 
+}
+
+.button:hover{
+    background-color: #2563EB;
+}
+
+.register{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    gap: 20px;
+    width: 300px;
+    height: 300px;
+    transform: translate(-50%, -50%);
+} 
